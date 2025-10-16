@@ -34,5 +34,5 @@ npm run build && npm start
 
 ## Files
 
-- API: `app/api/chat/route.ts` — forwards to `WEBHOOK_URL` and returns `{ reply }`
+- API: `app/api/chat/route.ts` — forwards to `WEBHOOK_URL` and returns `{ output }` Or `{ message }`
 - UI: `app/page.tsx` — shows messages, adds temporary `typing...`, then replaces it with the reply
