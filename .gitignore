@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+.next/static/
+.next/cache/
+
+# Build
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel
+
+# Turbo
+.turbo
+
+# Editor
+.idea/
+.vscode/
+
+# Coverage
+coverage/
+
+# Misc
+*.local
+*.log

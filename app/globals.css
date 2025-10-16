@@ -1,0 +1,76 @@
+html, body, #__next {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+  background: #0b0f17;
+  color: #e5e7eb;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+.message {
+  display: inline-block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  margin: 6px 0;
+  max-width: 80%;
+  white-space: pre-wrap;
+}
+.fromUser {
+  background: #1f2937;
+  align-self: flex-start; /* user on left */
+}
+.fromBot {
+  background: #111827;
+  border: 1px solid #1f2937;
+  align-self: flex-end; /* assistant on right */
+}
+.composer {
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #1f2937;
+  padding-top: 8px;
+}
+.textarea {
+  flex: 1;
+  resize: none;
+  background: #0f172a;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 60px;
+}
+.button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+.button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.typing {
+  opacity: 0.8;
+  font-style: italic;
+}
+
+
